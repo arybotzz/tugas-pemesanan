@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoran Lezat</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f8f8f8;
+    }
+
+    header {
+      background-color: #c0392b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #e74c3c;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #b03a2e;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #c0392b;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    img {
+      width: 100px;
+      height: 100px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input, textarea, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #c0392b;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #922b21;
+    }
+
+    footer {
+      background-color: #c0392b;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Restoran Lezat</h1>
+    <p>Selamat Datang di Restoran Lezat – Nikmati Hidangan Spesial Kami!</p>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#menu">Menu</a>
+    <a href="#pemesanan">Form Pemesanan</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <section id="beranda">
+    <h2>Beranda</h2>
+    <p>Selamat datang di <b>Restoran Lezat</b>! Kami menyajikan berbagai hidangan lezat dengan bahan segar setiap hari. Silakan telusuri menu kami, lakukan pemesanan secara online, dan rasakan cita rasa terbaik dari dapur kami!</p>
+  </section>
+
+  <section id="menu">
+    <h2>Menu Makanan</h2>
+    <ol>
+      <li>Nasi Goreng Spesial</li>
+      <li>Mie Ayam</li>
+      <li>Ayam Bakar Madu</li>
+      <li>Sate Ayam</li>
+    </ol>
+
+    <table>
+      <tr>
+        <th>Nama Makanan</th>
+        <th>Harga</th>
+        <th>Gambar</th>
+      </tr>
+      <tr>
+        <td>Nasi Goreng Spesial</td>
+        <td>Rp 25.000</td>
+        <td><img src="nasi-goreng.jpg" alt="Nasi Goreng"></td>
+      </tr>
+      <tr>
+        <td>Mie Ayam</td>
+        <td>Rp 20.000</td>
+        <td><img src="mie-ayam.jpg" alt="Mie Ayam"></td>
+      </tr>
+      <tr>
+        <td>Ayam Bakar Madu</td>
+        <td>Rp 30.000</td>
+        <td><img src="ayam-bakar.jpg" alt="Ayam Bakar"></td>
+      </tr>
+      <tr>
+        <td>Sate Ayam</td>
+        <td>Rp 28.000</td>
+        <td><img src="sate-ayam.jpg" alt="Sate Ayam"></td>
+      </tr>
+    </table>
+
+    <h2>Menu Minuman</h2>
+    <ul>
+      <li>Es Teh Manis</li>
+      <li>Jus Jeruk</li>
+      <li>Kopi Hitam</li>
+      <li>Air Mineral</li>
+    </ul>
+
+    <table>
+      <tr>
+        <th>Nama Minuman</th>
+        <th>Harga</th>
+        <th>Gambar</th>
+      </tr>
+      <tr>
+        <td>Es Teh Manis</td>
+        <td>Rp 10.000</td>
+        <td><img src="es-teh.jpg" alt="Es Teh"></td>
+      </tr>
+      <tr>
+        <td>Jus Jeruk</td>
+        <td>Rp 12.000</td>
+        <td><img src="jus-jeruk.jpg" alt="Jus Jeruk"></td>
+      </tr>
+      <tr>
+        <td>Kopi Hitam</td>
+        <td>Rp 15.000</td>
+        <td><img src="kopi-hitam.jpg" alt="Kopi Hitam"></td>
+      </tr>
+      <tr>
+        <td>Air Mineral</td>
+        <td>Rp 8.000</td>
+        <td><img src="air-mineral.jpg" alt="Air Mineral"></td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="pemesanan">
+    <h2>Form Pemesanan</h2>
+    <form>
+      <label>Nama Customer:</label>
+      <input type="text" name="nama" required>
+
+      <label>Alamat:</label>
+      <textarea name="alamat" required></textarea>
+
+      <label>No. HP:</label>
+      <input type="number" name="nohp" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Menu yang Dipesan:</label>
+      <select name="menu">
+        <option>Nasi Goreng Spesial</option>
+        <option>Mie Ayam</option>
+        <option>Ayam Bakar Madu</option>
+        <option>Sate Ayam</option>
+        <option>Es Teh Manis</option>
+        <option>Jus Jeruk</option>
+        <option>Kopi Hitam</option>
+        <option>Air Mineral</option>
+      </select>
+
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </section>
+
+  <section id="about">
+    <h2>Tentang Kami</h2>
+    <p><b>Restoran Lezat</b> didirikan pada tahun 2025 di Kota Medan. Kami berkomitmen menyajikan makanan berkualitas tinggi dengan pelayanan ramah dan cepat. Visi kami adalah menjadi restoran pilihan utama bagi para pecinta kuliner di Indonesia.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Restoran Lezat | Dibuat oleh Ary Juanda</p>
+  </footer>
+</body>
+</html>
